@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SK Um por Um</title>
+<script>try{document.documentElement.dataset.tema=localStorage.getItem('upu-tema')||'claro'}catch(e){document.documentElement.dataset.tema='claro'}</script>
+
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topo">
+  <b class="marca">🔧 SK Um por Um</b><span class="ver" id="ver"></span>
+  <span class="cresce"></span>
+  <button class="bt mini" id="bt-tema">🌙</button>
+</header>
+<nav class="abas" id="abas">
+  <button data-aba="projeto" class="on">📁 Projeto</button>
+  <button data-aba="mapa">🧭 Mapa</button>
+  <button data-aba="converter">🔁 Converter</button>
+  <button data-aba="previa">👁 Prévia</button>
+  <button data-aba="terminal">⌨️ Terminal</button>
+  <button data-aba="ia">🤖 IA</button>
+</nav>
+<main>
+  <section class="painel on" id="p-projeto"></section>
+  <section class="painel" id="p-mapa"></section>
+  <section class="painel" id="p-converter"></section>
+  <section class="painel" id="p-previa"></section>
+  <section class="painel" id="p-terminal"></section>
+  <section class="painel" id="p-ia"></section>
+</main>
+<div id="aviso" role="status"></div>
+<script src="js/lib/jszip.min.js"></script>
+<script src="js/00-base.js"></script>
+<script src="js/10-projeto.js"></script>
+<script src="js/20-mapa.js"></script>
+<script src="js/30-fatiar.js"></script>
+<script src="js/41-voz-kit.js"></script>
+<script src="js/40-ia.js"></script>
+<script src="js/45-rascunho.js"></script>
+<script src="js/46-molde.js"></script>
+<script src="js/47-nuvem.js"></script>
+<script src="js/50-converter.js"></script>
+<script src="js/55-previa-viva.js"></script>
+<script src="js/60-previa.js"></script>
+<script src="js/70-terminal.js"></script>
+<script src="js/99-app.js"></script>
+</body>
+</html>
